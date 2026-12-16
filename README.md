@@ -1,5 +1,5 @@
-# forcasting_house_prediction
-# 🏡 Forecasting House Prediction Accurately Using Smart Regression Techniques in Data Science
+# forcasting_HousePrice_prediction
+# 🏡 Forecasting House Price Prediction Accurately Using Smart Regression Techniques in Data Science
 
 This project presents a data science-driven approach to predict house prices using smart regression models. Through meticulous data processing, feature engineering, and machine learning techniques, we aim to provide a high-accuracy solution for forecasting residential property prices.
 
